@@ -1,1 +1,1 @@
-# staking
+# SimpleEthStaking.sol
